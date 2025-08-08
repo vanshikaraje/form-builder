@@ -1,12 +1,12 @@
 # Form Builder - Full Stack MERN Project
 
-**Form Builder** is a dynamic MERN stack application enhanced with Tailwind CSS for sleek styling. It enables creation of interactive categorized, cloze, and comprehension questions featuring drag-and-drop and fill-in-the-blank functionalities, designed to simplify question building and improve user engagement.
+**Form Builder** is a full-stack MERN application styled with Tailwind CSS. It allows you to create interactive categorized, cloze (fill-in-the-blank), and comprehension questions with drag-and-drop and MCQ features, making question building simple and engaging.
 
 ---
 
 ### About the Creator
 
-Made with passion by **Vanshika**, a driven B.Tech CSE student and full-stack developer. Skilled in React, Node.js, and Tailwind CSS, Vanshika crafts clean and user-friendly applications focused on real-world impact.
+Built by **Vanshika**, a passionate B.Tech CSE student and MERN stack developer. Skilled in MongoDB, Express.js, React.js, Node.js, and Tailwind CSS, Vanshika focuses on creating clean, efficient, and user-friendly web applications.
 
 ---
 
@@ -14,15 +14,15 @@ Made with passion by **Vanshika**, a driven B.Tech CSE student and full-stack de
 
 - Drag-and-drop categorized questions  
 - Fill-in-the-blank cloze questions  
-- Multi-question comprehension with MCQs  
-- Persistent data storage with MongoDB  
-- Modern styling with Tailwind CSS
+- Comprehension passages with multiple MCQs  
+- Data persistence using MongoDB  
+- Modern, responsive UI with Tailwind CSS
 
 ---
 
 ## Tech Stack
 
-React | Node.js | Express.js | MongoDB | Tailwind CSS
+MongoDB | Express.js | React.js | Node.js | Tailwind CSS
 
 ---
 
@@ -31,5 +31,5 @@ React | Node.js | Express.js | MongoDB | Tailwind CSS
 ```bash
 git clone https://github.com/vanshikaraje/form-builder.git
 cd form-builder
-# Follow frontend and backend setup instructions
-Thank you for checking out this project!
+# Install dependencies and run frontend/backend as per project setup
+Thank you for exploring this project!
